@@ -1,9 +1,9 @@
-cargo-binstall 1.28.0
+cargo-binstall 1.29.0
 cargo-edit-upgrade 0.13.14
-cargo-expand 1.0.127
+cargo-expand 1.0.128
 cargo generate 0.25.1
 just 1.59.0
-obelisk 0.43.0-rc.22 (14ff7dc)
+obelisk 0.43.0-rc.23 (b3491cb)
 rustc 1.100.0 (0ef1bc386 2026-11-09)
 wasm-tools 1.263.0
 node.js v22.23.5
